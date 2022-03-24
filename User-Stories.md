@@ -28,10 +28,10 @@
     - I'm able to create, edit, and delete a rental listing of my house.
 
  ### Reviews
-   * All users can view all my reviews associated to a listing.
+   * All users can view all my reviews and other users' reviews associated to a listing.
    * As an logged in user:
 
-     - I'm able to create, edit, and delete a my reviews to a listing.
+     - I'm able to create, edit, and delete my review to a listing.
 
 
 
